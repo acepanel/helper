@@ -68,7 +68,7 @@ func Exec(ctx context.Context, input, name string, args ...string) (stdout, stde
 	return stdout, stderr, code, err
 }
 
-// Run 执行命令，退出码非零视为失败，错误里带上 stderr 末尾几行
+// Run 执行命令，退出码非零视为失败，错误里带上 stderr 末尾几行，stderr 为空时取 stdout
 func Run(ctx context.Context, name string, args ...string) (string, error) {
 	return RunInput(ctx, "", name, args...)
 }
@@ -79,7 +79,11 @@ func RunInput(ctx context.Context, input, name string, args ...string) (string, 
 	if err == nil {
 		return stdout, nil
 	}
-	if msg := tail(stderr, 5); msg != "" {
+	msg := tail(stderr, 5)
+	if msg == "" {
+		msg = tail(stdout, 5)
+	}
+	if msg != "" {
 		return stdout, fmt.Errorf("%s: %w: %s", name, err, msg)
 	}
 	return stdout, fmt.Errorf("%s: %w", name, err)
