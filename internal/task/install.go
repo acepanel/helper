@@ -272,12 +272,15 @@ func downloadPanel(ctx context.Context, setupPath string, info *sys.Info) error 
 	}
 	_ = os.Remove(zipPath)
 
-	// 配置文件里的默认路径换成实际安装路径
+	// 配置文件里的默认路径和语言换成实际选择
 	config := filepath.Join(panelDir, "storage", "config.yml")
 	if err = os.Rename(filepath.Join(panelDir, "config.example.yml"), config); err != nil {
 		return err
 	}
 	if err = sys.RewriteLines(config, func(line string) (string, bool) {
+		if strings.HasPrefix(line, "  locale: ") {
+			line = "  locale: " + i18n.Lang
+		}
 		return strings.ReplaceAll(line, "/opt/ace", setupPath), true
 	}); err != nil {
 		return err

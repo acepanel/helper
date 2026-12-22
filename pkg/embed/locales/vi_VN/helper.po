@@ -1,0 +1,462 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: vi_VN\n"
+"X-Generator: xgotext\n"
+"X-Crowdin-Project: acepanel\n"
+"X-Crowdin-Project-ID: 822366\n"
+"X-Crowdin-Language: vi\n"
+"X-Crowdin-File: helper.pot\n"
+"X-Crowdin-File-ID: 1242\n"
+"Project-Id-Version: acepanel\n"
+"Language-Team: Vietnamese\n"
+"PO-Revision-Date: 2026-12-22 10:31\n"
+
+#: internal/ui/install.go:164
+#: internal/ui/install.go:172
+#: internal/ui/mount.go:181
+#: internal/ui/uninstall.go:144
+msgid "Abort"
+msgstr "Hủy bỏ"
+
+#: internal/ui/ui.go:52
+msgid "Aborted"
+msgstr "Đã hủy bỏ"
+
+#: internal/ui/task.go:156
+msgid "Aborting, waiting for the current command to stop..."
+msgstr "Đang hủy bỏ, chờ lệnh hiện tại dừng..."
+
+#: internal/ui/uninstall.go:126
+msgid "All data will be cleared and cannot be recovered!"
+msgstr "Toàn bộ dữ liệu sẽ bị xóa và không thể khôi phục!"
+
+#: internal/ui/uninstall.go:111
+msgid "Are you sure you want to uninstall the panel?"
+msgstr "Bạn có chắc chắn muốn gỡ cài đặt bảng điều khiển?"
+
+#: internal/ui/install.go:161
+#: internal/ui/install.go:168
+#: internal/ui/install.go:186
+#: internal/ui/mount.go:171
+#: internal/ui/mount.go:174
+#: internal/ui/mount.go:178
+#: internal/ui/mount.go:197
+#: internal/ui/uninstall.go:128
+#: internal/ui/uninstall.go:141
+#: internal/ui/uninstall.go:154
+msgid "Back"
+msgstr "Quay lại"
+
+#: internal/task/preflight.go:83
+msgid "CPU must support at least x86-64-v2 instruction set"
+msgstr "CPU phải hỗ trợ tối thiểu tập lệnh x86-64-v2"
+
+#: internal/ui/uninstall.go:138
+msgid "Cancel"
+msgstr "Hủy"
+
+#: internal/task/uninstall.go:16
+msgid "Checking installation"
+msgstr "Kiểm tra tình trạng cài đặt"
+
+#: internal/task/preflight.go:37
+msgid "Checking system release"
+msgstr "Kiểm tra phiên bản hệ thống"
+
+#: internal/task/preflight.go:26
+msgid "Checking system requirements"
+msgstr "Kiểm tra yêu cầu hệ thống"
+
+#: internal/task/install.go:288
+#: internal/task/install.go:300
+msgid "Checksum mismatch"
+msgstr "Checksum không khớp"
+
+#: internal/task/install.go:64
+msgid "Collecting panel information"
+msgstr "Thu thập thông tin bảng điều khiển"
+
+#: internal/task/install.go:50
+msgid "Configuring firewall"
+msgstr "Cấu hình tường lửa"
+
+#: internal/ui/install.go:161
+#: internal/ui/install.go:168
+#: internal/ui/menu.go:108
+#: internal/ui/mount.go:178
+#: internal/ui/uninstall.go:141
+msgid "Confirm"
+msgstr "Xác nhận"
+
+#: internal/ui/mount.go:107
+msgid "Confirm Operation"
+msgstr "Xác nhận thao tác"
+
+#: internal/ui/uninstall.go:110
+msgid "Confirm Uninstallation"
+msgstr "Xác nhận gỡ cài đặt"
+
+#: internal/ui/uninstall.go:128
+msgid "Continue"
+msgstr "Tiếp tục"
+
+#: internal/task/install.go:40
+msgid "Creating swap file"
+msgstr "Tạo tệp swap"
+
+#: internal/task/install.go:59
+msgid "Creating systemd service"
+msgstr "Tạo dịch vụ systemd"
+
+#: internal/task/install.go:31
+msgid "Creating www user"
+msgstr "Tạo người dùng www"
+
+#: internal/task/install.go:63
+msgid "Detecting installed apps"
+msgstr "Dò tìm các ứng dụng đã cài đặt"
+
+#: internal/ui/mount.go:192
+msgid "Device"
+msgstr "Thiết bị"
+
+#: internal/ui/menu.go:77
+#: internal/ui/mount.go:166
+msgid "Disk Partition"
+msgstr "Phân vùng ổ đĩa"
+
+#: internal/ui/mount.go:108
+msgid "Disk: %s, Mount Point: %s, File System: %s"
+msgstr "Ổ đĩa: %s, điểm gắn kết: %s, hệ thống tệp: %s"
+
+#: internal/task/install.go:47
+msgid "Downloading panel"
+msgstr "Tải xuống bảng điều khiển"
+
+#: internal/ui/mount.go:143
+msgid "Enter the mount point path (e.g. /opt/ace)"
+msgstr "Nhập đường dẫn điểm gắn kết (ví dụ: /opt/ace)"
+
+#: internal/ui/menu.go:78
+msgid "Exit"
+msgstr "Thoát"
+
+#: internal/ui/install.go:138
+msgid "Exit and reboot manually"
+msgstr "Thoát và khởi động lại thủ công"
+
+#: internal/task/install.go:247
+msgid "Failed to download checksum"
+msgstr "Không thể tải xuống checksum"
+
+#: internal/task/install.go:242
+msgid "Failed to download panel"
+msgstr "Không thể tải xuống bảng điều khiển"
+
+#: internal/task/install.go:219
+msgid "Failed to get version info"
+msgstr "Không thể lấy thông tin phiên bản"
+
+#: internal/task/install.go:333
+msgid "Failed to initialize panel"
+msgstr "Không thể khởi tạo bảng điều khiển"
+
+#: internal/task/install.go:222
+msgid "Failed to parse version info"
+msgstr "Không thể phân tích thông tin phiên bản"
+
+#: internal/task/install.go:336
+msgid "Failed to sync panel"
+msgstr "Không thể đồng bộ bảng điều khiển"
+
+#: internal/task/install.go:253
+msgid "Failed to unzip panel"
+msgstr "Không thể giải nén bảng điều khiển"
+
+#: internal/ui/mount.go:154
+#: internal/ui/mount.go:194
+msgid "File System"
+msgstr "Hệ thống tệp"
+
+#: internal/ui/uninstall.go:131
+msgid "For safety, please wait before proceeding"
+msgstr "Để đảm bảo an toàn, vui lòng chờ trước khi tiếp tục"
+
+#: internal/task/mount.go:63
+msgid "Formatting partition"
+msgstr "Định dạng phân vùng"
+
+#: internal/ui/uninstall.go:124
+msgid "High-risk operation"
+msgstr "Thao tác có rủi ro cao"
+
+#: internal/task/install.go:62
+msgid "Initializing panel"
+msgstr "Khởi tạo bảng điều khiển"
+
+#: internal/ui/install.go:44
+msgid "Install AcePanel to %s?"
+msgstr "Cài đặt AcePanel vào %s?"
+
+#: internal/ui/install.go:156
+#: internal/ui/menu.go:75
+msgid "Install Panel"
+msgstr "Cài đặt bảng điều khiển"
+
+#: internal/ui/install.go:175
+msgid "Installation failed"
+msgstr "Cài đặt thất bại"
+
+#: internal/ui/install.go:179
+msgid "Installation successful"
+msgstr "Đã cài đặt xong"
+
+#: internal/task/install.go:34
+msgid "Installing dependencies"
+msgstr "Cài đặt các gói phụ thuộc"
+
+#: internal/ui/install.go:209
+msgid "Kernel"
+msgstr "Kernel"
+
+#: internal/task/preflight.go:61
+msgid "Kernel version too old, requires 5.x or above"
+msgstr "Phiên bản kernel quá cũ, yêu cầu 5.x trở lên"
+
+#: internal/ui/install.go:210
+msgid "Memory"
+msgstr "Bộ nhớ"
+
+#: internal/ui/install.go:213
+msgid "Mirror"
+msgstr "Nguồn mirror"
+
+#: internal/ui/mount.go:142
+#: internal/ui/mount.go:193
+msgid "Mount Point"
+msgstr "Điểm gắn kết"
+
+#: internal/task/mount.go:55
+msgid "Mount point is not empty"
+msgstr "Điểm gắn kết không trống"
+
+#: internal/task/mount.go:66
+msgid "Mounting partition"
+msgstr "Gắn kết phân vùng"
+
+#: internal/ui/mount.go:174
+msgid "Next"
+msgstr "Tiếp theo"
+
+#: internal/ui/install.go:44
+#: internal/ui/mount.go:109
+#: internal/ui/uninstall.go:112
+msgid "No"
+msgstr "Không"
+
+#: internal/ui/mount.go:82
+msgid "No available disks found"
+msgstr "Không tìm thấy ổ đĩa khả dụng"
+
+#: internal/task/install.go:232
+msgid "No download URL found for architecture %s"
+msgstr "Không tìm thấy URL tải xuống cho kiến trúc %s"
+
+#: internal/ui/mount.go:136
+msgid "Only unused disks are listed, all data on it will be erased"
+msgstr "Chỉ liệt kê các ổ đĩa chưa sử dụng, toàn bộ dữ liệu trên ổ đĩa sẽ bị xóa"
+
+#: internal/ui/mount.go:184
+msgid "Operation failed"
+msgstr "Thao tác thất bại"
+
+#: internal/task/install.go:37
+msgid "Optimizing system settings"
+msgstr "Tối ưu hóa cài đặt hệ thống"
+
+#: internal/task/preflight.go:67
+msgid "Panel is already installed"
+msgstr "Bảng điều khiển đã được cài đặt"
+
+#: internal/task/uninstall.go:21
+msgid "Panel is not installed"
+msgstr "Bảng điều khiển chưa được cài đặt"
+
+#: internal/ui/mount.go:190
+msgid "Partition and mount successful"
+msgstr "Đã phân vùng và gắn kết xong"
+
+#: internal/sys/disk.go:89
+msgid "Partition not found after partitioning"
+msgstr "Không tìm thấy phân vùng sau khi phân vùng ổ đĩa"
+
+#: internal/task/mount.go:59
+msgid "Partitioning disk"
+msgstr "Phân vùng ổ đĩa"
+
+#: internal/ui/uninstall.go:125
+msgid "Please backup all data before uninstalling."
+msgstr "Hãy sao lưu toàn bộ dữ liệu trước khi gỡ cài đặt."
+
+#: internal/ui/mount.go:147
+msgid "Please enter an absolute path"
+msgstr "Vui lòng nhập đường dẫn tuyệt đối"
+
+#: internal/ui/install.go:99
+msgid "Please run the installer again after the system is back to continue the installation."
+msgstr "Sau khi hệ thống khởi động lại, hãy chạy lại trình cài đặt để tiếp tục."
+
+#: internal/task/mount.go:23
+#: internal/task/preflight.go:55
+#: internal/task/uninstall.go:18
+msgid "Please run with root privileges"
+msgstr "Vui lòng chạy với quyền root"
+
+#: internal/task/mount.go:46
+msgid "Preparing mount point"
+msgstr "Chuẩn bị điểm gắn kết"
+
+#: internal/ui/mount.go:170
+msgid "Preparing partition tools..."
+msgstr "Đang chuẩn bị công cụ phân vùng..."
+
+#: internal/ui/uninstall.go:136
+msgid "Press Enter %d more times to skip"
+msgstr "Nhấn Enter thêm %d lần để bỏ qua"
+
+#: internal/ui/mount.go:174
+msgid "Previous"
+msgstr "Trước"
+
+#: internal/ui/menu.go:108
+msgid "Quit"
+msgstr "Thoát"
+
+#: internal/ui/install.go:137
+msgid "Reboot now"
+msgstr "Khởi động lại ngay"
+
+#: internal/ui/mount.go:156
+msgid "Recommended"
+msgstr "Khuyên dùng"
+
+#: internal/ui/install.go:208
+msgid "Release"
+msgstr "Phiên bản"
+
+#: internal/task/uninstall.go:32
+msgid "Removing CLI tool"
+msgstr "Gỡ bỏ công cụ CLI"
+
+#: internal/task/uninstall.go:43
+msgid "Removing installation directory"
+msgstr "Xóa thư mục cài đặt"
+
+#: internal/task/uninstall.go:40
+msgid "Removing swap file"
+msgstr "Xóa tệp swap"
+
+#: internal/ui/menu.go:108
+msgid "Select"
+msgstr "Chọn"
+
+#: internal/ui/mount.go:135
+msgid "Select Disk"
+msgstr "Chọn ổ đĩa"
+
+#: internal/ui/menu.go:73
+msgid "Select Operation"
+msgstr "Chọn thao tác"
+
+#: internal/ui/install.go:125
+#: internal/ui/uninstall.go:138
+msgid "Skip"
+msgstr "Bỏ qua"
+
+#: internal/task/uninstall.go:25
+msgid "Stopping panel service"
+msgstr "Dừng dịch vụ bảng điều khiển"
+
+#: internal/ui/install.go:207
+msgid "System"
+msgstr "Hệ thống"
+
+#: internal/ui/uninstall.go:152
+msgid "Thank you for using AcePanel."
+msgstr "Cảm ơn bạn đã sử dụng AcePanel."
+
+#: internal/ui/install.go:124
+msgid "The current system release is outdated. It is strongly recommended to run AcePanel on the latest system release. Upgrade the system now?"
+msgstr "Phiên bản hệ thống hiện tại đã cũ. Chúng tôi đặc biệt khuyến nghị chạy AcePanel trên phiên bản hệ thống mới nhất. Nâng cấp hệ thống ngay bây giờ?"
+
+#: internal/ui/install.go:183
+msgid "The information above will be printed again after exiting the installer."
+msgstr "Thông tin trên sẽ được in lại sau khi thoát trình cài đặt."
+
+#: internal/ui/install.go:135
+msgid "The system has been upgraded and needs a reboot before continuing"
+msgstr "Hệ thống đã được nâng cấp và cần khởi động lại trước khi tiếp tục"
+
+#: internal/ui/menu.go:76
+#: internal/ui/uninstall.go:119
+msgid "Uninstall Panel"
+msgstr "Gỡ cài đặt bảng điều khiển"
+
+#: internal/ui/uninstall.go:147
+msgid "Uninstallation failed"
+msgstr "Gỡ cài đặt thất bại"
+
+#: internal/ui/uninstall.go:151
+msgid "Uninstallation successful"
+msgstr "Đã gỡ cài đặt xong"
+
+#: internal/sys/disk.go:101
+msgid "Unsupported filesystem type: %s"
+msgstr "Loại hệ thống tệp không được hỗ trợ: %s"
+
+#: internal/task/preflight.go:58
+msgid "Unsupported operating system"
+msgstr "Hệ điều hành không được hỗ trợ"
+
+#: internal/task/preflight.go:30
+msgid "Updating package index"
+msgstr "Cập nhật chỉ mục gói"
+
+#: internal/ui/install.go:125
+msgid "Upgrade"
+msgstr "Nâng cấp"
+
+#: internal/task/preflight.go:47
+msgid "Upgrading system packages"
+msgstr "Nâng cấp các gói hệ thống"
+
+#: internal/ui/uninstall.go:132
+msgid "Waiting:"
+msgstr "Đang chờ:"
+
+#: internal/ui/mount.go:176
+msgid "Warning: This will erase all data on the disk!"
+msgstr "Cảnh báo: Thao tác này sẽ xóa toàn bộ dữ liệu trên ổ đĩa!"
+
+#: internal/ui/install.go:44
+#: internal/ui/mount.go:109
+#: internal/ui/uninstall.go:112
+msgid "Yes"
+msgstr "Có"
+
+#: internal/ui/install.go:204
+msgid "latest"
+msgstr "mới nhất"
+
+#: internal/ui/uninstall.go:132
+msgid "seconds"
+msgstr "giây"
+
+#: internal/ui/install.go:202
+msgid "update available"
+msgstr "có bản cập nhật"
+

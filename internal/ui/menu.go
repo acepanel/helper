@@ -24,7 +24,9 @@ func newLangPage(app *App) *langPage {
 			Options(
 				huh.NewOption("简体中文", "zh_CN"),
 				huh.NewOption("繁體中文", "zh_TW"),
-				huh.NewOption("English", "en_US"),
+				huh.NewOption("English", "en"),
+				huh.NewOption("Русский", "ru_RU"),
+				huh.NewOption("Tiếng Việt", "vi_VN"),
 			).
 			Value(&p.lang),
 	))
@@ -42,6 +44,7 @@ func (p *langPage) update(msg tea.Msg) (page, tea.Cmd) {
 	locale := gotext.NewLocaleFSWithPath(p.lang, embed.LocalesFS, "locales")
 	locale.AddDomain("helper")
 	i18n.T = locale
+	i18n.Lang = p.lang
 	next := newMenuPage(p.app)
 	return next, next.init()
 }

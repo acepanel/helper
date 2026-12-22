@@ -1,0 +1,462 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru_RU\n"
+"X-Generator: xgotext\n"
+"X-Crowdin-Project: acepanel\n"
+"X-Crowdin-Project-ID: 822366\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: helper.pot\n"
+"X-Crowdin-File-ID: 1242\n"
+"Project-Id-Version: acepanel\n"
+"Language-Team: Russian\n"
+"PO-Revision-Date: 2026-12-22 10:31\n"
+
+#: internal/ui/install.go:164
+#: internal/ui/install.go:172
+#: internal/ui/mount.go:181
+#: internal/ui/uninstall.go:144
+msgid "Abort"
+msgstr "Прервать"
+
+#: internal/ui/ui.go:52
+msgid "Aborted"
+msgstr "Прервано"
+
+#: internal/ui/task.go:156
+msgid "Aborting, waiting for the current command to stop..."
+msgstr "Прерывание, ожидание остановки текущей команды…"
+
+#: internal/ui/uninstall.go:126
+msgid "All data will be cleared and cannot be recovered!"
+msgstr "Все данные будут удалены без возможности восстановления!"
+
+#: internal/ui/uninstall.go:111
+msgid "Are you sure you want to uninstall the panel?"
+msgstr "Вы действительно хотите удалить панель?"
+
+#: internal/ui/install.go:161
+#: internal/ui/install.go:168
+#: internal/ui/install.go:186
+#: internal/ui/mount.go:171
+#: internal/ui/mount.go:174
+#: internal/ui/mount.go:178
+#: internal/ui/mount.go:197
+#: internal/ui/uninstall.go:128
+#: internal/ui/uninstall.go:141
+#: internal/ui/uninstall.go:154
+msgid "Back"
+msgstr "Назад"
+
+#: internal/task/preflight.go:83
+msgid "CPU must support at least x86-64-v2 instruction set"
+msgstr "CPU должен поддерживать как минимум набор инструкций x86-64-v2"
+
+#: internal/ui/uninstall.go:138
+msgid "Cancel"
+msgstr "Отмена"
+
+#: internal/task/uninstall.go:16
+msgid "Checking installation"
+msgstr "Проверка установки"
+
+#: internal/task/preflight.go:37
+msgid "Checking system release"
+msgstr "Проверка версии системы"
+
+#: internal/task/preflight.go:26
+msgid "Checking system requirements"
+msgstr "Проверка системных требований"
+
+#: internal/task/install.go:288
+#: internal/task/install.go:300
+msgid "Checksum mismatch"
+msgstr "Контрольная сумма не совпадает"
+
+#: internal/task/install.go:64
+msgid "Collecting panel information"
+msgstr "Сбор сведений о панели"
+
+#: internal/task/install.go:50
+msgid "Configuring firewall"
+msgstr "Настройка брандмауэра"
+
+#: internal/ui/install.go:161
+#: internal/ui/install.go:168
+#: internal/ui/menu.go:108
+#: internal/ui/mount.go:178
+#: internal/ui/uninstall.go:141
+msgid "Confirm"
+msgstr "Подтвердить"
+
+#: internal/ui/mount.go:107
+msgid "Confirm Operation"
+msgstr "Подтверждение операции"
+
+#: internal/ui/uninstall.go:110
+msgid "Confirm Uninstallation"
+msgstr "Подтверждение удаления"
+
+#: internal/ui/uninstall.go:128
+msgid "Continue"
+msgstr "Продолжить"
+
+#: internal/task/install.go:40
+msgid "Creating swap file"
+msgstr "Создание swap-файла"
+
+#: internal/task/install.go:59
+msgid "Creating systemd service"
+msgstr "Создание службы systemd"
+
+#: internal/task/install.go:31
+msgid "Creating www user"
+msgstr "Создание пользователя www"
+
+#: internal/task/install.go:63
+msgid "Detecting installed apps"
+msgstr "Поиск установленных приложений"
+
+#: internal/ui/mount.go:192
+msgid "Device"
+msgstr "Устройство"
+
+#: internal/ui/menu.go:77
+#: internal/ui/mount.go:166
+msgid "Disk Partition"
+msgstr "Разметка диска"
+
+#: internal/ui/mount.go:108
+msgid "Disk: %s, Mount Point: %s, File System: %s"
+msgstr "Диск: %s, точка монтирования: %s, файловая система: %s"
+
+#: internal/task/install.go:47
+msgid "Downloading panel"
+msgstr "Скачивание панели"
+
+#: internal/ui/mount.go:143
+msgid "Enter the mount point path (e.g. /opt/ace)"
+msgstr "Введите путь к точке монтирования (например, /opt/ace)"
+
+#: internal/ui/menu.go:78
+msgid "Exit"
+msgstr "Выйти"
+
+#: internal/ui/install.go:138
+msgid "Exit and reboot manually"
+msgstr "Выйти и перезагрузить вручную"
+
+#: internal/task/install.go:247
+msgid "Failed to download checksum"
+msgstr "Не удалось скачать контрольную сумму"
+
+#: internal/task/install.go:242
+msgid "Failed to download panel"
+msgstr "Не удалось скачать панель"
+
+#: internal/task/install.go:219
+msgid "Failed to get version info"
+msgstr "Не удалось получить сведения о версии"
+
+#: internal/task/install.go:333
+msgid "Failed to initialize panel"
+msgstr "Не удалось инициализировать панель"
+
+#: internal/task/install.go:222
+msgid "Failed to parse version info"
+msgstr "Не удалось разобрать сведения о версии"
+
+#: internal/task/install.go:336
+msgid "Failed to sync panel"
+msgstr "Не удалось синхронизировать панель"
+
+#: internal/task/install.go:253
+msgid "Failed to unzip panel"
+msgstr "Не удалось распаковать панель"
+
+#: internal/ui/mount.go:154
+#: internal/ui/mount.go:194
+msgid "File System"
+msgstr "Файловая система"
+
+#: internal/ui/uninstall.go:131
+msgid "For safety, please wait before proceeding"
+msgstr "В целях безопасности подождите, прежде чем продолжить"
+
+#: internal/task/mount.go:63
+msgid "Formatting partition"
+msgstr "Форматирование раздела"
+
+#: internal/ui/uninstall.go:124
+msgid "High-risk operation"
+msgstr "Опасная операция"
+
+#: internal/task/install.go:62
+msgid "Initializing panel"
+msgstr "Инициализация панели"
+
+#: internal/ui/install.go:44
+msgid "Install AcePanel to %s?"
+msgstr "Установить AcePanel в %s?"
+
+#: internal/ui/install.go:156
+#: internal/ui/menu.go:75
+msgid "Install Panel"
+msgstr "Установить панель"
+
+#: internal/ui/install.go:175
+msgid "Installation failed"
+msgstr "Не удалось выполнить установку"
+
+#: internal/ui/install.go:179
+msgid "Installation successful"
+msgstr "Установка завершена"
+
+#: internal/task/install.go:34
+msgid "Installing dependencies"
+msgstr "Установка зависимостей"
+
+#: internal/ui/install.go:209
+msgid "Kernel"
+msgstr "Ядро"
+
+#: internal/task/preflight.go:61
+msgid "Kernel version too old, requires 5.x or above"
+msgstr "Версия ядра устарела, требуется 5.x или новее"
+
+#: internal/ui/install.go:210
+msgid "Memory"
+msgstr "Память"
+
+#: internal/ui/install.go:213
+msgid "Mirror"
+msgstr "Зеркало"
+
+#: internal/ui/mount.go:142
+#: internal/ui/mount.go:193
+msgid "Mount Point"
+msgstr "Точка монтирования"
+
+#: internal/task/mount.go:55
+msgid "Mount point is not empty"
+msgstr "Точка монтирования не пуста"
+
+#: internal/task/mount.go:66
+msgid "Mounting partition"
+msgstr "Подключение раздела"
+
+#: internal/ui/mount.go:174
+msgid "Next"
+msgstr "Далее"
+
+#: internal/ui/install.go:44
+#: internal/ui/mount.go:109
+#: internal/ui/uninstall.go:112
+msgid "No"
+msgstr "Нет"
+
+#: internal/ui/mount.go:82
+msgid "No available disks found"
+msgstr "Доступные диски не найдены"
+
+#: internal/task/install.go:232
+msgid "No download URL found for architecture %s"
+msgstr "Не найдена ссылка на скачивание для архитектуры %s"
+
+#: internal/ui/mount.go:136
+msgid "Only unused disks are listed, all data on it will be erased"
+msgstr "Показаны только неиспользуемые диски, все данные на выбранном диске будут удалены"
+
+#: internal/ui/mount.go:184
+msgid "Operation failed"
+msgstr "Не удалось выполнить операцию"
+
+#: internal/task/install.go:37
+msgid "Optimizing system settings"
+msgstr "Оптимизация параметров системы"
+
+#: internal/task/preflight.go:67
+msgid "Panel is already installed"
+msgstr "Панель уже установлена"
+
+#: internal/task/uninstall.go:21
+msgid "Panel is not installed"
+msgstr "Панель не установлена"
+
+#: internal/ui/mount.go:190
+msgid "Partition and mount successful"
+msgstr "Раздел создан и подключен"
+
+#: internal/sys/disk.go:89
+msgid "Partition not found after partitioning"
+msgstr "Раздел не найден после разметки диска"
+
+#: internal/task/mount.go:59
+msgid "Partitioning disk"
+msgstr "Разметка диска"
+
+#: internal/ui/uninstall.go:125
+msgid "Please backup all data before uninstalling."
+msgstr "Перед удалением сделайте резервную копию всех данных."
+
+#: internal/ui/mount.go:147
+msgid "Please enter an absolute path"
+msgstr "Введите абсолютный путь"
+
+#: internal/ui/install.go:99
+msgid "Please run the installer again after the system is back to continue the installation."
+msgstr "После перезагрузки системы снова запустите установщик, чтобы продолжить установку."
+
+#: internal/task/mount.go:23
+#: internal/task/preflight.go:55
+#: internal/task/uninstall.go:18
+msgid "Please run with root privileges"
+msgstr "Запустите с правами root"
+
+#: internal/task/mount.go:46
+msgid "Preparing mount point"
+msgstr "Подготовка точки монтирования"
+
+#: internal/ui/mount.go:170
+msgid "Preparing partition tools..."
+msgstr "Подготовка инструментов разметки…"
+
+#: internal/ui/uninstall.go:136
+msgid "Press Enter %d more times to skip"
+msgstr "Нажимайте Enter, чтобы пропустить (осталось нажатий: %d)"
+
+#: internal/ui/mount.go:174
+msgid "Previous"
+msgstr "Назад"
+
+#: internal/ui/menu.go:108
+msgid "Quit"
+msgstr "Выйти"
+
+#: internal/ui/install.go:137
+msgid "Reboot now"
+msgstr "Перезагрузить сейчас"
+
+#: internal/ui/mount.go:156
+msgid "Recommended"
+msgstr "Рекомендуется"
+
+#: internal/ui/install.go:208
+msgid "Release"
+msgstr "Версия"
+
+#: internal/task/uninstall.go:32
+msgid "Removing CLI tool"
+msgstr "Удаление утилиты CLI"
+
+#: internal/task/uninstall.go:43
+msgid "Removing installation directory"
+msgstr "Удаление каталога установки"
+
+#: internal/task/uninstall.go:40
+msgid "Removing swap file"
+msgstr "Удаление swap-файла"
+
+#: internal/ui/menu.go:108
+msgid "Select"
+msgstr "Выбрать"
+
+#: internal/ui/mount.go:135
+msgid "Select Disk"
+msgstr "Выберите диск"
+
+#: internal/ui/menu.go:73
+msgid "Select Operation"
+msgstr "Выберите действие"
+
+#: internal/ui/install.go:125
+#: internal/ui/uninstall.go:138
+msgid "Skip"
+msgstr "Пропустить"
+
+#: internal/task/uninstall.go:25
+msgid "Stopping panel service"
+msgstr "Остановка службы панели"
+
+#: internal/ui/install.go:207
+msgid "System"
+msgstr "Система"
+
+#: internal/ui/uninstall.go:152
+msgid "Thank you for using AcePanel."
+msgstr "Спасибо за использование AcePanel."
+
+#: internal/ui/install.go:124
+msgid "The current system release is outdated. It is strongly recommended to run AcePanel on the latest system release. Upgrade the system now?"
+msgstr "Текущая версия системы устарела. Настоятельно рекомендуется использовать AcePanel на последней версии системы. Обновить систему сейчас?"
+
+#: internal/ui/install.go:183
+msgid "The information above will be printed again after exiting the installer."
+msgstr "После выхода из установщика эта информация будет выведена еще раз."
+
+#: internal/ui/install.go:135
+msgid "The system has been upgraded and needs a reboot before continuing"
+msgstr "Система обновлена, для продолжения требуется перезагрузка"
+
+#: internal/ui/menu.go:76
+#: internal/ui/uninstall.go:119
+msgid "Uninstall Panel"
+msgstr "Удалить панель"
+
+#: internal/ui/uninstall.go:147
+msgid "Uninstallation failed"
+msgstr "Не удалось выполнить удаление"
+
+#: internal/ui/uninstall.go:151
+msgid "Uninstallation successful"
+msgstr "Удаление завершено"
+
+#: internal/sys/disk.go:101
+msgid "Unsupported filesystem type: %s"
+msgstr "Неподдерживаемый тип файловой системы: %s"
+
+#: internal/task/preflight.go:58
+msgid "Unsupported operating system"
+msgstr "Неподдерживаемая операционная система"
+
+#: internal/task/preflight.go:30
+msgid "Updating package index"
+msgstr "Обновление индекса пакетов"
+
+#: internal/ui/install.go:125
+msgid "Upgrade"
+msgstr "Обновить"
+
+#: internal/task/preflight.go:47
+msgid "Upgrading system packages"
+msgstr "Обновление системных пакетов"
+
+#: internal/ui/uninstall.go:132
+msgid "Waiting:"
+msgstr "Ожидание:"
+
+#: internal/ui/mount.go:176
+msgid "Warning: This will erase all data on the disk!"
+msgstr "Внимание: все данные на диске будут удалены!"
+
+#: internal/ui/install.go:44
+#: internal/ui/mount.go:109
+#: internal/ui/uninstall.go:112
+msgid "Yes"
+msgstr "Да"
+
+#: internal/ui/install.go:204
+msgid "latest"
+msgstr "последняя версия"
+
+#: internal/ui/uninstall.go:132
+msgid "seconds"
+msgstr "с"
+
+#: internal/ui/install.go:202
+msgid "update available"
+msgstr "доступно обновление"
+
