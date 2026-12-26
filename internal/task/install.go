@@ -253,7 +253,7 @@ func downloadPanel(ctx context.Context, setupPath string, info *sys.Info) error 
 
 	panelDir := filepath.Join(setupPath, "panel")
 	zipPath := filepath.Join(panelDir, "panel.zip")
-	_, err = sys.Run(ctx, "aria2c", "-c", "--file-allocation=falloc", "--allow-overwrite=true", "--auto-file-renaming=false",
+	_, err = sys.Run(ctx, "aria2c", "-c", "--file-allocation=none", "--allow-overwrite=true", "--auto-file-renaming=false",
 		"--console-log-level=notice", "--summary-interval=2", "--retry-wait=5", "--max-tries=5",
 		"-x", "16", "-s", "16", "-k", "1M", "-d", panelDir, "-o", filepath.Base(zipPath), downloadHost+dl.URL)
 	if err != nil {
